@@ -1,4 +1,4 @@
-# 构建与验证 YX-DOS 磁盘版 w355
+# 构建与验证 YX-DOS w355
 
 以下路径和命令均相对于仓库根目录。`native/` 保存系统源码、构建资源、手册和测试脚本。原始文件校验值见 [w355-native.sha256](w355-native.sha256)。
 
@@ -15,3 +15,22 @@
 ## 源码导航
 
 从 `native/startup.s`、`native/shell.c`、`native/fs.c` 和 `native/floppy/yx_floppy.s` 阅读启动、命令、文件系统及软驱逻辑。`native/MANUAL.TXT` 是操作手册。应用程序布局见 `native/YX16.md`，服务号还需对照 `native/console/app.inc` 的实际分派。
+
+## 双版本构建
+
+`VERSION` 保存正式版本号 `1.0`，`WORK_VERSION` 保存开发号 `w355`。配置 `CC65_ROOT` 和 `YX_RUNTIME` 后执行以下命令。
+
+| 命令 | 输出文件（位于 `out/`） |
+|---|---|
+| `sh package.sh test` | `YX-DOS-v1.0-test-w355.img` 和 `YX-DOS-v1.0-test-w355.nes` |
+| `sh package.sh release` | `YX-DOS-v1.0.img` 和 `YX-DOS-v1.0.nes` |
+
+开发迭代时递增 `WORK_VERSION`，正式发布时单独管理 `VERSION`。正式构建会验证基线文件和整盘摘要。切换基线时需同步更新校验清单、镜像摘要及卡带加载器布局检查。原始 `w355` 标签保留。
+
+`cartridge/build.py` 以磁盘镜像的内存副本构造只读 C 盘，13 个 ROM 页各存放 63 个扇区。脚本校验引导读扇区调用、系统盘读入口及原生程序跳转指令。使用者须自行提供有权使用的 F 型固件。生成的 NES 包含部分固件字库和兼容例程，分发前应确认相应授权。
+
+```sh
+for scenario in boot drives; do
+  node cartridge/verify.cjs "$YX_RUNTIME/ember_wasm.js" out/YX-DOS-v1.0.nes out/YX-DOS-v1.0.img "out/$scenario" "$scenario" || exit 1
+done
+```
