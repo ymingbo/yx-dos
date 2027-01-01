@@ -1,0 +1,102 @@
+YX-DOS 1.0
+
+DIR [path] [/P] [/W] [/B] [/L]
+/S recurse, /A include hidden
+/A:D dirs, /A:-D files
+/A flags D R H S A, - excludes
+/O:N name E ext S size D time
+/O:GN dirs first then name
+/O:-S largest first
+Sort up to 224 matches/folder.
+DEL /P asks for each file.
+COPY a.txt+b.txt out.txt
+HELP DIR or DIR /? for syntax.
+SCREEN 0 English, 1 Chinese
+DATE MM-DD-YY or MM-DD-YYYY
+TIME HH:MM or HH:MM:SS
+Enter keeps current setting.
+Session clock starts at 00:00
+on build date, resets on boot.
+BBGCDOS /Z1 basic /Z2 common
+/Z3 level 1 /Z4 full on big RAM
+/U unloads Chinese display.
+Keep font disk in for Z1-Z3.
+CD [path]   MD path   RD path
+TYPE file   COPY [/Y] src dst
+COPY *.TXT dir   DEL *.TXT
+DEL *.* asks for confirmation.
+COPY CON file (end with Ctrl+Z)
+REN file name   DEL file
+VOL FREE VER CLS HELP PAUSE PINYIN WUBI
+PROMPT $P$G   ECHO text
+ECHO text > file, >> to append
+DIR, TYPE, VER, VOL, FREE can
+also redirect to a disk file.
+
+Left/Right edit. Up/Down recall
+16 commands. Esc clears input.
+A: and FAT 8.3 filenames.
+DEMO runs a legacy YX65 COM.
+HEX file  Show 96 bytes/page.
+Space: next page. Q/Esc: quit.
+Use an 8.3 name in current dir.
+YX16 COM max 16384 bytes.
+YX65 COM max 1024 bytes.
+YXCDOS selects a font cache.
+1 or Enter  Basic (on demand)
+2  Full cache, like YXCDOS /Z4
+Esc cancels.
+Keep the system disk inserted.
+Glyphs load on first use.
+Before swapping disks, run
+YXCDOS /Z4 on large RAM.
+After YXCDOS use Alt+Fn or
+Shift+Alt+digit (0 means F10).
+F1  QW code (5448 or D6D0)
+F2  Pinyin      F3  Wubi
+F4  Resume Pinyin or Wubi
+F9  Symbols, repeat for next
+    group. Esc restores mode.
+F10 English     Ctrl+F9 Width
+Type to list. Space picks first.
+1-5 or Alt+1-5 selects.
+Comma/period change page.
+< previous page, > next page.
+Esc cancels composition.
+BAT supports %0-%9, IF [NOT]
+EXIST, labels and GOTO.
+
+Swap in a Yuxing software disk,
+type DIR *.EXE /B to list names,
+then type NAME.EXE to run it.
+EDIT file  Full screen, 6144 B
+Use an 8.3 name in current dir.
+| marks cursor. * means edited.
+F1 or Alt+H for keyboard help.
+Alt+F file menu. F2 save.
+Esc quit, Y save, N discard.
+Load YXCDOS for GB2312 text.
+LEDIT file (up to 1024 bytes)
+.l list, > marks current line
+.t first line, .n next line
+.i insert, .r replace at +
+.d delete, .s save and exit
+.q discard, Ctrl+C cancel
+Plain input inserts at cursor.
+79 bytes per input line.
+BBGCDOS runs A:\YXCDOS.EXE.
+EXIT ends a batch only.
+TREE [path] [/F] [/A]
+/F files, /A ASCII branches
+ATTRIB [+R|-R ...] [path] [/S]
+Flags R H S A, /S recurse.
+DISKCOPY A: A:  Single drive
+S source, D target, Y confirm.
+FORMAT A:  Quick FAT12 format
+Enter checks disk, Y confirms.
+/V:label sets the disk label.
+C: ROM (cartridge only, read only)
+A: floppy. Switch before writes.
+1.44 MB only. Use a blank disk.
+No recovery after interruption.
+End of YX-DOS manual.

@@ -1,0 +1,118 @@
+{
+  "ERR0": [
+    "",
+    ""
+  ],
+  "ERR1": [
+    "Disk I/O error",
+    "磁盘读写错误"
+  ],
+  "ERR2": [
+    "File not found",
+    "文件没有找到"
+  ],
+  "ERR3": [
+    "File already exists",
+    "文件名重复"
+  ],
+  "ERR4": [
+    "Disk or directory full",
+    "磁盘空间不够"
+  ],
+  "ERR5": [
+    "Invalid file or disk",
+    "文件或磁盘无效"
+  ],
+  "ERR6": [
+    "Access denied",
+    "拒绝访问"
+  ],
+  "ERR7": [
+    "Invalid drive specification",
+    "磁盘不存在"
+  ],
+  "ERR8": [
+    "Invalid directory",
+    "目录无效"
+  ],
+  "ERR9": [
+    "Directory is not empty",
+    "目录非空"
+  ],
+  "ERR10": [
+    "Syntax error",
+    "语法错误"
+  ],
+  "NO_LABEL": [
+    " Volume in drive A has no label\n",
+    "磁盘A没有卷标\n"
+  ],
+  "LABEL": [
+    " Volume in drive A is ",
+    "磁盘A的卷标是 "
+  ],
+  "PATH": [
+    "Directory of A:",
+    "目录是 A:"
+  ],
+  "DIR": [
+    " <DIR>    ",
+    " <目录>   "
+  ],
+  "PAUSE": [
+    "Press any key to continue...",
+    "按任意键继续..."
+  ],
+  "FILES": [
+    " file(s) ",
+    " 个文件  "
+  ],
+  "BYTES": [
+    " bytes\n",
+    " 字节\n"
+  ],
+  "FREE": [
+    " bytes free\n",
+    " 剩余字节\n"
+  ],
+  "OVERWRITE": [
+    "Overwrite (Y/N)? ",
+    "覆盖已有文件(Y/N)? "
+  ],
+  "DELETE": [
+    "Delete all files (Y/N)? ",
+    "删除所有文件(Y/N)? "
+  ],
+  "COPIED": [
+    " file(s) copied.\n",
+    " 个文件已复制\n"
+  ],
+  "BAD": [
+    "Bad command or file name\n",
+    "命令错误,未找到执行程序\n"
+  ],
+  "ON": [
+    "ECHO is on.\n",
+    "ECHO 是 开\n"
+  ],
+  "OFF": [
+    "ECHO is off.\n",
+    "ECHO 是 关\n"
+  ],
+  "VER": [
+    "YX-DOS 1.0\n",
+    "裕兴中文DOS 1.0\n"
+  ],
+  "LOADING": [
+    "Starting Chinese mode...\n",
+    "启动中文模式...\n"
+  ],
+  "HELP": [
+    "YX-DOS 1.0   Command reference\n\nFolders   DIR CD MD RD TREE\nFiles     COPY REN DEL ATTRIB\nView      TYPE HEX\nEdit      EDIT LEDIT\nDisk      VOL FREE FORMAT\n          DISKCOPY\nChinese   YXCDOS SCREEN\nInput     PINYIN WUBI QW\nSystem    CLS VER DATE TIME\n          PROMPT RUN EXIT\nBatch     ECHO REM PAUSE\n\nUp/Down   Command history\nHELP DIR  Directory options\n",
+    "       YX-DOS 1.0  命令速查\n\n目录    DIR CD MD RD TREE\n文件    COPY REN DEL ATTRIB\n查看    TYPE HEX\n编辑    EDIT LEDIT\n磁盘    VOL FREE FORMAT DISKCOPY\n中文    YXCDOS SCREEN\n输入    PINYIN WUBI QW\n系统    CLS VER DATE TIME PROMPT\n运行    RUN EXIT ECHO REM PAUSE\n\n用法    HELP 命令名\n"
+  ],
+  "ROMFREE": [
+    " bytes free (RO)\n",
+    " 字节空闲(只读)\n"
+  ]
+}

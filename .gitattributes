@@ -1,0 +1,4 @@
+/native/** -text
+*.DAT binary
+*.bin binary
+CCLIB16 binary

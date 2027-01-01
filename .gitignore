@@ -1,0 +1,17 @@
+/out/
+/native/build/
+__pycache__/
+*.pyc
+*.raw
+*.img
+*.rom
+*.wasm
+*.deb
+*.zip
+*.tar.gz
+*.env
+.env*
+/tools/
+/test-runtime/
+/baseline/
+/EmberFC-reference/

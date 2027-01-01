@@ -1,0 +1,142 @@
+{
+  "DIR": [
+    "DIR [path] /P /W /B /L /S\n/A[:][-]DASHR  /O[:][-]GNESD\nN name E ext S size D date\nG folders first; - reverses",
+    "DIR [路径] [/P] [/W] [/B] [/S]\n显示目录文件及子目录\n/P 分页  /W 宽列  /B 仅文件名\n/S 含子目录  /L 小写\n/A[:][-]DASHR 按属性筛选\n/O[:][-]GNESD 指定排序\nG 目录优先 N 名称 E 扩展名\nS 大小 D 日期 - 逆序"
+  ],
+  "COPY": [
+    "COPY [/Y] src[+src...] dst\nCOPY CON file  Ctrl+Z ends",
+    "COPY [/Y] 源文件[+文件] 目标\n复制或合并文件，/Y 允许覆盖\nCOPY CON 文件名，Ctrl+Z 结束"
+  ],
+  "DEL": [
+    "DEL file [/P]  Confirm each",
+    "DEL 文件名 [/P]\n删除文件，/P 逐个确认"
+  ],
+  "DATE": [
+    "DATE [MM-DD-YY] or MM-DD-YYYY\nSession starts on build date",
+    "DATE [月-日-年]\n显示或设置日期\n直接按回车保持原日期"
+  ],
+  "TIME": [
+    "TIME [HH:MM[:SS]]  Session only",
+    "TIME [时:分:秒]\n显示或设置时间\n直接按回车保持原时间"
+  ],
+  "SCREEN": [
+    "SCREEN 0 English  1 Chinese",
+    "SCREEN 0 英文  1 中文\n切换显示方式"
+  ],
+  "YXCDOS": [
+    "YXCDOS  Select font cache\n/Z4 Full cache   /U Unload",
+    "YXCDOS  选择中文字库\n/Z4 全量字库  /U 卸载中文"
+  ],
+  "EXIT": [
+    "EXIT ends BAT. Shell stays.",
+    "EXIT 结束批处理\n常驻命令解释程序不能退出"
+  ],
+  "CD": [
+    "CD [path]  CD..  CD\\",
+    "CD [路径] 显示或改变当前目录\nCD.. 上级目录  CD\\ 根目录"
+  ],
+  "CLS": [
+    "CLS  Clear display",
+    "CLS 清除屏幕"
+  ],
+  "ECHO": [
+    "ECHO [ON|OFF|text]",
+    "ECHO [ON/OFF/文字]\n控制回显或输出文字"
+  ],
+  "MD": [
+    "MD path",
+    "MD 目录名  建立子目录"
+  ],
+  "RD": [
+    "RD empty-directory",
+    "RD 目录名  删除空目录"
+  ],
+  "REN": [
+    "REN file new-name",
+    "REN 原文件名 新文件名\n更改文件名"
+  ],
+  "REM": [
+    "REM comment",
+    "REM 文字  批处理注释"
+  ],
+  "TYPE": [
+    "TYPE file",
+    "TYPE 文件名  显示文本内容"
+  ],
+  "VER": [
+    "VER  Show version",
+    "VER 显示系统版本"
+  ],
+  "VOL": [
+    "VOL [drive:]  Show volume label",
+    "VOL [盘:] 显示磁盘的卷标"
+  ],
+  "?": [
+    "? command or command /?",
+    "HELP [命令名]  查看命令说明\n也可以输入 命令名 /?"
+  ],
+  "EDIT": [
+    "EDIT file\nF2 Save   Esc Quit   F1 Help",
+    "EDIT 文件名  全屏编辑\nF2 保存  Esc 退出  F1 帮助"
+  ],
+  "FREE": [
+    "FREE [drive:]  Free bytes",
+    "FREE [盘:] 显示空闲字节数\n卡带系统盘只读"
+  ],
+  "PROMPT": [
+    "PROMPT $P$G",
+    "PROMPT $P$G  设置命令提示符\n$P 当前路径  $G 大于号"
+  ],
+  "PAUSE": [
+    "PAUSE  Wait for a key",
+    "PAUSE 暂停批处理，按键继续"
+  ],
+  "HEX": [
+    "HEX file  Space next, Q quit",
+    "HEX 文件名  十六进制查看\n空格翻页  Q 退出"
+  ],
+  "RUN": [
+    "RUN program [args]",
+    "RUN 程序名 [参数]  执行程序"
+  ],
+  "TREE": [
+    "TREE [path] [/F] [/A]\n/F Files  /A ASCII branches",
+    "TREE [路径] [/F] [/A]\n显示目录树，/F 列出文件"
+  ],
+  "ATTRIB": [
+    "ATTRIB [+R|-R ...] [path] [/S]\nR Read-only S System H Hidden\nA Archive  /S Subdirectories",
+    "ATTRIB [+R/-R ...] [路径] [/S]\nR 只读 H 隐藏 S 系统 A 存档\n/S 包含子目录"
+  ],
+  "LEDIT": [
+    "LEDIT file\n.s Save   .q Quit   .l List",
+    "LEDIT 文件名  行编辑\n.s 保存退出  .q 放弃  .l 列表"
+  ],
+  "FORMAT": [
+    "FORMAT A: [/L] [/V:label]\n/L 720K    /V Volume label\n/S Install from ROM (1.44 MB)\nUse a blank disk in A:",
+    "FORMAT A: [/L] [/V:卷标]\n格式化空白软盘，回车后按Y确认\n/L 格式化720K低密软盘\n/V:卷标 写入磁盘卷标\n/S 从卡带生成裕兴系统盘\n仅限1.44MB，单独使用"
+  ],
+  "DISKCOPY": [
+    "DISKCOPY A: A: [/V]\nS Source   D Target   Y Confirm\nUse a blank 1.44 MB target.",
+    "DISKCOPY A: A: [/V]\n复制1.44MB软盘并逐扇区校验\nS 源盘  D 空白目标盘  Y 确认"
+  ],
+  "PINYIN": [
+    "PINYIN   Alt+F2 / Shift+Alt+2",
+    "PINYIN  拼音输入\nAlt+F2 或 Shift+Alt+2"
+  ],
+  "WUBI": [
+    "WUBI   Alt+F3 / Shift+Alt+3",
+    "WUBI  五笔输入\nAlt+F3 或 Shift+Alt+3"
+  ],
+  "QW": [
+    "QW   Alt+F1 / Shift+Alt+1\n5448 or D6D0",
+    "QW  区位国标\nAlt+F1 或 Shift+Alt+1\n输入 5448 或 D6D0 得到中"
+  ],
+  "A:": [
+    "A:   Select floppy drive",
+    "A: 切换到软驱"
+  ],
+  "C:": [
+    "C:   Read-only cartridge drive",
+    "C: 切换到只读卡带系统盘"
+  ]
+}
